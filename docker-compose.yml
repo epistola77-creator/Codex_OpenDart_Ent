@@ -1,0 +1,9 @@
+services:
+  opendart-mcp:
+    build: .
+    container_name: opendart-mcp
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
